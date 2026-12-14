@@ -1,0 +1,6 @@
+desktop/target/
+node_modules/
+desktop/gen/
+*.log
+*.exe
+
