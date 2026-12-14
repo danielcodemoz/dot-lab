@@ -1,0 +1,18 @@
+[package]
+name = "ekumi"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+[dependencies]
+tauri = {version = "2",features=[]}
+rusqlite = { version = "0.32.1",features = ["bundled"] }
+[features]
+default=["custom-protocol"]
+custom-protocol=["tauri/custom-protocol"]
+[profile.release]
+opt-level=2
+strip=true
+debug=false
+
